@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "user": { "name": "Alex Morgan", "initials": "AM", "role": "Fund Administrator" },
+    "date": "14 Apr 2026",
+    "totalWorkflows": 26
+  },
+
+  "navTabs": [
+    { "id": "activity", "label": "Activity Centre", "active": true },
+    { "id": "funds", "label": "Funds" },
+    { "id": "workflows", "label": "Workflows" },
+    { "id": "investors", "label": "Investors" },
+    { "id": "reports", "label": "Reports" },
+    { "id": "payments", "label": "Payments" }
+  ],
+
+  "filterChips": [
+    { "id": "all", "label": "All items", "active": true },
+    { "id": "workflows", "label": "Workflows" },
+    { "id": "capital", "label": "Capital Events" },
+    { "id": "reports", "label": "Reports" },
+    { "id": "payments", "label": "Payments" }
+  ],
+
+  "navWorkflows": {
+    "title": "NAV Workflows",
+    "icon": "chart",
+    "iconColor": "blue",
+    "count": 26,
+    "totalRows": 26,
+    "columns": ["Fund", "Workflow", "Value date", "Progress", "Step status"],
+    "rows": [
+      {
+        "id": "nw1",
+        "fund": { "name": "Apex Capital Fund", "sub": "Multi-Strategy Alpha" },
+        "workflow": "Monthly NAV Workflow",
+        "valueDate": "30 Jun 2025",
+        "progress": 72,
+        "progressColor": "green",
+        "steps": [
+          { "label": "Trade capture", "status": "done" },
+          { "label": "Security master", "status": "done" },
+          { "label": "Pricing & FX", "status": "done" },
+          { "label": "Client approval", "status": "warn" }
+        ],
+        "modal": {
+          "title": "Apex Capital Fund – Monthly NAV Workflow",
+          "subtitle": "Apex Management Ltd  ·  Value date: 30 Jun 2025",
+          "kpis": [
+            { "label": "Subscriptions (YTD)", "value": "$33.0M", "sub": "Net: $32.34M" },
+            { "label": "Redemptions (YTD)", "value": "$5.0M", "sub": "Net: $5.05M" },
+            { "label": "Workflow progress", "value": "72%", "sub": "8 of 11 steps done" },
+            { "label": "Pending actions", "value": "2", "sub": "Client approval needed", "warn": true }
+          ],
+          "workflowSteps": [
+            { "name": "Pre period end checks", "status": "done" },
+            { "name": "Transactions processing", "status": "done" },
+            { "name": "Payable / Receivable", "status": "done" },
+            { "name": "Capital and P&L", "status": "done" },
+            { "name": "Reports review", "status": "done" },
+            { "name": "Post NAV", "status": "done" },
+            { "name": "Client approval – NAV", "status": "warn" },
+            { "name": "Client approval – PCAP & FS", "status": "warn" }
+          ],
+          "investors": [
+            { "name": "Investor A", "opening": "$0.0M", "subscriptions": "+$10.0M", "redemptions": "$0.0M", "pnl": "+$0.85M", "fees": "-$0.20M", "closing": "$10.65M", "status": "Active" },
+            { "name": "Investor B", "opening": "$0.0M", "subscriptions": "+$15.0M", "redemptions": "$0.0M", "pnl": "+$1.29M", "fees": "-$0.30M", "closing": "$15.99M", "status": "Active" },
+            { "name": "Investor C", "opening": "$20.0M", "subscriptions": "$0.0M", "redemptions": "-$5.0M", "pnl": "+$1.72M", "fees": "-$0.41M", "closing": "$16.31M", "status": "Active" },
+            { "name": "Investor D", "opening": "$0.0M", "subscriptions": "+$8.0M", "redemptions": "$0.0M", "pnl": "+$0.22M", "fees": "-$0.16M", "closing": "$8.06M", "status": "Active" },
+            { "name": "Investor E", "opening": "$30.0M", "subscriptions": "$0.0M", "redemptions": "$0.0M", "pnl": "+$2.58M", "fees": "-$0.61M", "closing": "$31.97M", "status": "Active" }
+          ]
+        }
+      },
+      {
+        "id": "nw2",
+        "fund": { "name": "Horizon Fixed Income", "sub": "Investment Grade Bonds" },
+        "workflow": "Monthly NAV Workflow",
+        "valueDate": "30 Jun 2025",
+        "progress": 45,
+        "progressColor": "amber",
+        "steps": [
+          { "label": "Trade capture", "status": "done" },
+          { "label": "Pricing & FX", "status": "warn" },
+          { "label": "Income", "status": "gray" },
+          { "label": "Reconciliation", "status": "gray" }
+        ],
+        "modal": {
+          "title": "Horizon Fixed Income – Monthly NAV Workflow",
+          "subtitle": "Horizon Asset Management  ·  Value date: 30 Jun 2025",
+          "kpis": [
+            { "label": "Subscriptions (YTD)", "value": "$18.5M", "sub": "Net: $18.0M" },
+            { "label": "Redemptions (YTD)", "value": "$2.1M", "sub": "Net: $2.15M" },
+            { "label": "Workflow progress", "value": "45%", "sub": "5 of 11 steps done" },
+            { "label": "Pending actions", "value": "4", "sub": "Pricing review needed", "warn": true }
+          ],
+          "workflowSteps": [
+            { "name": "Pre period end checks", "status": "done" },
+            { "name": "Transactions processing", "status": "done" },
+            { "name": "Payable / Receivable", "status": "done" },
+            { "name": "Capital and P&L", "status": "done" },
+            { "name": "Reports review", "status": "warn" },
+            { "name": "Post NAV", "status": "gray" },
+            { "name": "Client approval – NAV", "status": "gray" },
+            { "name": "Client approval – PCAP & FS", "status": "gray" }
+          ],
+          "investors": [
+            { "name": "Investor A", "opening": "$5.0M", "subscriptions": "+$8.5M", "redemptions": "-$1.0M", "pnl": "+$0.50M", "fees": "-$0.12M", "closing": "$12.88M", "status": "Active" },
+            { "name": "Investor B", "opening": "$10.0M", "subscriptions": "$0.0M", "redemptions": "-$1.1M", "pnl": "+$0.90M", "fees": "-$0.21M", "closing": "$9.59M", "status": "Active" }
+          ]
+        }
+      },
+      {
+        "id": "nw3",
+        "fund": { "name": "Meridian Growth Fund", "sub": "Small Cap Equity" },
+        "workflow": "Weekly DA Workflow",
+        "valueDate": "14 Apr 2026",
+        "progress": 100,
+        "progressColor": "green",
+        "steps": [
+          { "label": "Trade capture", "status": "done" },
+          { "label": "Security master", "status": "done" },
+          { "label": "Pricing & FX", "status": "done" },
+          { "label": "Reconciliation", "status": "done" }
+        ],
+        "modal": {
+          "title": "Meridian Growth Fund – Weekly DA Workflow",
+          "subtitle": "Meridian Partners  ·  Value date: 14 Apr 2026",
+          "kpis": [
+            { "label": "AUM", "value": "$124M", "sub": "As of Apr 2026" },
+            { "label": "Weekly Trades", "value": "47", "sub": "All processed" },
+            { "label": "Workflow progress", "value": "100%", "sub": "11 of 11 steps done" },
+            { "label": "Pending actions", "value": "0", "sub": "All clear" }
+          ],
+          "workflowSteps": [
+            { "name": "Pre period end checks", "status": "done" },
+            { "name": "Transactions processing", "status": "done" },
+            { "name": "Payable / Receivable", "status": "done" },
+            { "name": "Capital and P&L", "status": "done" },
+            { "name": "Reports review", "status": "done" },
+            { "name": "Post NAV", "status": "done" },
+            { "name": "Client approval – NAV", "status": "done" },
+            { "name": "Client approval – PCAP & FS", "status": "done" }
+          ],
+          "investors": [
+            { "name": "Investor A", "opening": "$60.0M", "subscriptions": "$0.0M", "redemptions": "$0.0M", "pnl": "+$5.20M", "fees": "-$0.60M", "closing": "$64.60M", "status": "Active" },
+            { "name": "Investor B", "opening": "$50.0M", "subscriptions": "$0.0M", "redemptions": "$0.0M", "pnl": "+$4.30M", "fees": "-$0.50M", "closing": "$53.80M", "status": "Active" }
+          ]
+        }
+      },
+      {
+        "id": "nw4",
+        "fund": { "name": "Vantage Infrastructure", "sub": "Real Assets Portfolio" },
+        "workflow": "Quarterly NAV Workflow",
+        "valueDate": "31 Mar 2026",
+        "progress": 58,
+        "progressColor": "blue",
+        "steps": [
+          { "label": "Trade capture", "status": "done" },
+          { "label": "Valuation", "status": "warn" },
+          { "label": "Income", "status": "gray" },
+          { "label": "Client approval", "status": "gray" }
+        ],
+        "modal": {
+          "title": "Vantage Infrastructure – Quarterly NAV Workflow",
+          "subtitle": "Vantage Capital  ·  Value date: 31 Mar 2026",
+          "kpis": [
+            { "label": "Subscriptions (YTD)", "value": "$50.0M", "sub": "Net: $48.5M" },
+            { "label": "Redemptions (YTD)", "value": "$0.0M", "sub": "Net: $0.0M" },
+            { "label": "Workflow progress", "value": "58%", "sub": "6 of 11 steps done" },
+            { "label": "Pending actions", "value": "3", "sub": "Valuation review", "warn": true }
+          ],
+          "workflowSteps": [
+            { "name": "Pre period end checks", "status": "done" },
+            { "name": "Transactions processing", "status": "done" },
+            { "name": "Payable / Receivable", "status": "done" },
+            { "name": "Valuation review", "status": "warn" },
+            { "name": "Capital and P&L", "status": "gray" },
+            { "name": "Reports review", "status": "gray" },
+            { "name": "Post NAV", "status": "gray" },
+            { "name": "Client approval – NAV", "status": "gray" }
+          ],
+          "investors": [
+            { "name": "Investor A", "opening": "$25.0M", "subscriptions": "+$25.0M", "redemptions": "$0.0M", "pnl": "+$1.80M", "fees": "-$0.40M", "closing": "$51.40M", "status": "Active" },
+            { "name": "Investor B", "opening": "$0.0M", "subscriptions": "+$25.0M", "redemptions": "$0.0M", "pnl": "+$1.80M", "fees": "-$0.40M", "closing": "$26.40M", "status": "Active" }
+          ]
+        }
+      },
+      {
+        "id": "nw5",
+        "fund": { "name": "Steerhead NL", "sub": "Large Cap Direct Lending" },
+        "workflow": "DA Daily Workflow",
+        "valueDate": "26 Sep 2025",
+        "progress": 62,
+        "progressColor": "amber",
+        "steps": [
+          { "label": "Trade capture", "status": "done" },
+          { "label": "Security master", "status": "done" },
+          { "label": "Pricing & FX", "status": "done" },
+          { "label": "Income", "status": "warn" }
+        ],
+        "modal": {
+          "title": "Steerhead NL – DA Daily Workflow",
+          "subtitle": "Steerhead Management  ·  Value date: 26 Sep 2025",
+          "kpis": [
+            { "label": "AUM", "value": "$87M", "sub": "Direct lending" },
+            { "label": "Daily Trades", "value": "12", "sub": "3 pending" },
+            { "label": "Workflow progress", "value": "62%", "sub": "7 of 11 steps done" },
+            { "label": "Pending actions", "value": "1", "sub": "Income processing", "warn": true }
+          ],
+          "workflowSteps": [
+            { "name": "Pre period end checks", "status": "done" },
+            { "name": "Transactions processing", "status": "done" },
+            { "name": "Payable / Receivable", "status": "done" },
+            { "name": "Security master", "status": "done" },
+            { "name": "Pricing & FX", "status": "done" },
+            { "name": "Income processing", "status": "warn" },
+            { "name": "Reconciliation", "status": "gray" },
+            { "name": "Client approval", "status": "gray" }
+          ],
+          "investors": [
+            { "name": "Investor A", "opening": "$40.0M", "subscriptions": "$0.0M", "redemptions": "$0.0M", "pnl": "+$1.20M", "fees": "-$0.28M", "closing": "$40.92M", "status": "Active" },
+            { "name": "Investor B", "opening": "$30.0M", "subscriptions": "$0.0M", "redemptions": "$0.0M", "pnl": "+$0.90M", "fees": "-$0.21M", "closing": "$30.69M", "status": "Active" }
+          ]
+        }
+      }
+    ]
+  },
+
+  "otherWorkflows": {
+    "title": "Other Workflows",
+    "icon": "clock",
+    "iconColor": "gray",
+    "count": 2,
+    "columns": ["Fund", "Name", "Value date", "Status"],
+    "rows": [
+      {
+        "id": "ow1",
+        "fund": { "name": "Steerhead Tech", "sub": "Innovation Fund" },
+        "name": "Controller Report Pack",
+        "valueDate": "30 May 2025",
+        "tags": [
+          { "label": "Pre-req check", "type": "pending" },
+          { "label": "CAS Reports ✓", "type": "delivered" }
+        ]
+      },
+      {
+        "id": "ow2",
+        "fund": { "name": "Steerhead Tech", "sub": "Innovation Fund" },
+        "name": "Controller Report Pack",
+        "valueDate": "12 Mar 2025",
+        "tags": [
+          { "label": "Pre-req check", "type": "pending" },
+          { "label": "CAS Reports ✓", "type": "delivered" }
+        ]
+      }
+    ]
+  },
+
+  "capitalEvents": {
+    "title": "Capital Events",
+    "icon": "dollar",
+    "iconColor": "amber",
+    "count": 10,
+    "totalRows": 10,
+    "columns": ["ID", "Fund", "Type", "Value date", "Status"],
+    "rows": [
+      { "id": "5004", "fund": "EBBR Rep III", "type": "Net Call", "valueDate": "30 Mar 2026", "status": "initiated" },
+      { "id": "4999", "fund": "EBBR Rep III", "type": "Call", "valueDate": "30 Mar 2026", "status": "initiated" },
+      { "id": "4994", "fund": "EBBR Rep III", "type": "Call", "valueDate": "30 Mar 2026", "status": "initiated" },
+      { "id": "4987", "fund": "EBBR Rep III", "type": "Call", "valueDate": "13 Mar 2026", "status": "initiated" },
+      { "id": "4963", "fund": "EBBR Fund I", "type": "Call", "valueDate": "14 Feb 2026", "status": "review" }
+    ]
+  },
+
+  "reports": {
+    "title": "Reports",
+    "icon": "file",
+    "iconColor": "green",
+    "count": 2,
+    "columns": ["Entity", "Report", "Group", "Created", "Status"],
+    "rows": [
+      { "id": "r1", "entity": "Steerhead Alt Energy", "report": "Reconciliations", "group": "Accounting", "created": "30 May 2025", "status": "delivered" },
+      { "id": "r2", "entity": "AHTestFeeder", "report": "Carry Calculation", "group": "Accounting", "created": "—", "status": "pending" }
+    ]
+  },
+
+  "payments": {
+    "title": "Payments",
+    "icon": "card",
+    "iconColor": "purple",
+    "count": 2,
+    "columns": ["ID", "Type", "Value date", "Amount", "Description", "Status"],
+    "rows": [
+      { "id": "406", "type": "Deal Payment", "valueDate": "20 Jun 2025", "amount": "50,000.00", "description": "test", "status": "client" },
+      { "id": "399", "type": "One Off Payment", "valueDate": "19 Jun 2025", "amount": "9,000.00", "description": "test", "status": "client" }
+    ]
+  }
+}
